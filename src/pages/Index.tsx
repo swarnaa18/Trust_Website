@@ -15,10 +15,11 @@ import partnershipImg from "@/assets/trust/partnership.jpeg";
 import Agnelo from "@/assets/trust/Agnelo.png";
 import Arnav from "@/assets/trust/Arnav.jpg";
 import Thomas from "@/assets/trust/Thomas.png";
-// import Subidita from "@/assets/trust/Subidita.jpg";
-import Guilherme from "@/assets/trust/Guilherme.jpeg";
+import Anamitra from "@/assets/trust/Anamitra.jpeg"
+// import Guilherme from "@/assets/trust/Guilherme.jpeg";
 import Prathinav from "@/assets/trust/Prathinav.jpeg";
 import Manish from "@/assets/trust/Manish.jpg";
+// import Subidita from "@/assets/trust/Subidita.jpg";
 // import Balraj from "@/assets/trust/Balraj.jpeg";
 import awardsImg from "@/assets/trust/award1.png";
 import awardsImg2 from "@/assets/trust/award2.png";
@@ -2560,12 +2561,12 @@ function Team() {
   ];
   const executiveLeadership = [
     {
-      name: "Guilherme Barcellos",
-      role: "Director – Business Development & Strategic Partnerships",
-      img: Guilherme,
+      name: "Anamitra Acharya",
+      role: "Head – Management Services",
+      img: Anamitra,
       icon: Users,
-      d: "Driving US market expansion, enterprise sales, and strategic healthcare partnerships.",
-   },
+      d: "Supports business operations, administration, strategic coordination, and organizational services to ensure efficient execution across the organization.",
+    },
     // {
     //   name: "Manish Dash Sharma",
     //   role: "Chief Technology Officer (CTO)",
@@ -2597,12 +2598,6 @@ function Team() {
   ];
 
   const operations = [
-    {
-      name: "Anamitra Acharya",
-      role: "Head – Management Services",
-      icon: Users,
-      d: "Supports business operations, administration, strategic coordination, and organizational services to ensure efficient execution across the organization.",
-    },
     {
       name: "Denzil Haniel",
       role: "Principal – Human Resources Management",
