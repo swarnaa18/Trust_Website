@@ -3,6 +3,7 @@ import logo from "@/assets/trust/Logo HIT.png";
 import wearableOverview from "@/assets/trust/wearable-overview.png";
 import wearableVideo from "@/assets/trust/wearable.mp4";
 import elderCareVideo from "@/assets/trust/Trust ElderCareWearable.mp4";
+import landingpage2 from "@/assets/trust/landingpage_2.jpeg";
 import enterpriseVideo from "@/assets/trust/enterprise.mp4";
 import hilBridgeVideo from "@/assets/trust/HIL-Bridge.mp4";
 import autismVideo from "@/assets/trust/English Autism.mp4";
@@ -3180,6 +3181,18 @@ export default function Index() {
     <main id="main-content" className="min-h-screen">
       <Nav />
       <VideoShowcase />
+
+{/* TRUST AI Connected Care Infographic */}
+<section className="bg-slate-50 px-5 py-8 sm:px-8 lg:px-10">
+  <div className="container-trust mx-auto max-w-7xl">
+    <img
+      src={landingpage2}
+      alt="TRUST AI Connected Care and Health Intelligence infographic"
+      className="block h-auto w-full rounded-2xl object-contain shadow-sm"
+    />
+  </div>
+</section>
+
       <HealthIntelligenceWearable />
       <ElderCare />
       <HealthIntelligenceLayer />
