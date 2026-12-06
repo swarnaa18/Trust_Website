@@ -16,7 +16,7 @@ import partnershipImg from "@/assets/trust/partnership.jpeg";
 import Agnelo from "@/assets/trust/Agnelo.png";
 import Arnav from "@/assets/trust/Arnav.jpg";
 import Thomas from "@/assets/trust/Thomas.png";
-import Anamitra from "@/assets/trust/Anamitra.jpeg"
+import Anamitra from "@/assets/trust/Anamitra.jpeg";
 // import Guilherme from "@/assets/trust/Guilherme.jpeg";
 import Prathinav from "@/assets/trust/Prathinav.jpeg";
 import Manish from "@/assets/trust/Manish.jpg";
@@ -3182,16 +3182,16 @@ export default function Index() {
       <Nav />
       <VideoShowcase />
 
-{/* TRUST AI Connected Care Infographic */}
-<section className="bg-slate-50 px-5 py-8 sm:px-8 lg:px-10">
-  <div className="container-trust mx-auto max-w-7xl">
-    <img
-      src={landingpage2}
-      alt="TRUST AI Connected Care and Health Intelligence infographic"
-      className="block h-auto w-full rounded-2xl object-contain shadow-sm"
-    />
-  </div>
-</section>
+      {/* TRUST AI Connected Care Infographic */}
+      <section className="bg-slate-50 px-5 py-8 sm:px-8 lg:px-10">
+        <div className="container-trust mx-auto max-w-7xl">
+          <img
+            src={landingpage2}
+            alt="TRUST AI Connected Care and Health Intelligence infographic"
+            className="block h-auto w-full rounded-2xl object-contain shadow-sm"
+          />
+        </div>
+      </section>
 
       <HealthIntelligenceWearable />
       <ElderCare />
